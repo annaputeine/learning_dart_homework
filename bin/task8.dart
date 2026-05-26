@@ -1,4 +1,1 @@
-double f_to_c (int g)
-{
-  return (g-32)/1.8;
-}
+double fareinheitToCelsius(int g) => (g - 32) / 1.8;

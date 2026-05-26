@@ -1,4 +1,4 @@
-int average ({required int a, required int b})
-{
-  return (a+b)~/2;
-}
+int average({
+  required int a,
+  required int b,
+}) => (a + b) ~/ 2;

@@ -1,4 +1,4 @@
-int multiply ({required int a, required int b})
-{
-  return a*b;
-}
+int multiply({
+  required int a,
+  required int b,
+}) => a * b;
